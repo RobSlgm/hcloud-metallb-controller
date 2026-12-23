@@ -1,11 +1,13 @@
+calculation:
+  branches:
+    main:
+      label: beta
+    feature:
+      mode: ContinuousDelivery
+  mode: ContinuousDelivery
+output:
+  assembly-file-versioning-format: "{MajorMinorPatch}.{WeightedPreReleaseNumber}"
+  assembly-informational-format: "{MajorMinorPatch}+{ShortSha}"
+  assembly-versioning-format: "{MajorMinorPatch}.0"
+  commit-date-format: "yyyy-MM-ddTHH:mm:ssZ"
 workflow: GitHubFlow/v1
-mode: ContinuousDelivery
-branches:
-  main:
-    label: "beta"
-  feature:
-    mode: ContinuousDelivery
-assembly-versioning-format: '{MajorMinorPatch}.0'
-assembly-file-versioning-format: '{MajorMinorPatch}.{WeightedPreReleaseNumber}'
-assembly-informational-format: '{MajorMinorPatch}+{ShortSha}'
-commit-date-format: yyyy-MM-ddTHH:mm:ssZ
